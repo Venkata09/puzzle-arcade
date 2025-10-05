@@ -1,0 +1,18 @@
+
+# General
+.DS_Store
+*.log
+
+# Python
+python/.venv/
+python/.pytest_cache/
+python/__pycache__/
+
+# Node
+node/node_modules/
+
+# Java
+java/target/
+
+# Go
+go/bin/
