@@ -50,12 +50,4 @@ npm test
 node index.js 8
 ```
 
-## Next Steps / Portfolio Ideas
-- Add **Conway's Game of Life** with a concurrent Go version (goroutines per stripe).
-- Add **Sudoku** backtracking with heuristics; **Maze** generator/solver (DFS/BFS).
-- Add **benchmarks** across languages; plot results.
-- Add **CI** with GitHub Actions (Go/Python/Java/Node matrices).
-- Add **web UI** (React) that calls the Node or Go HTTP API.
-- Extend to **C#** or **Rust** for breadth.
-
 MIT License.
