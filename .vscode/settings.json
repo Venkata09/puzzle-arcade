@@ -1,0 +1,18 @@
+{
+  "go.useLanguageServer": true,
+  "go.formatTool": "gofumpt",
+  "go.toolsManagement.autoUpdate": true,
+  "go.lintTool": "staticcheck",
+  "go.lintOnSave": "package",
+  "go.testOnSave": true,
+  "editor.formatOnSave": true,
+  "gopls": {
+    "ui.semanticTokens": true,
+    "staticcheck": true
+  },
+  "python.testing.pytestEnabled": true,
+  "python.testing.unittestEnabled": false,
+  "python.testing.pytestArgs": [
+    "python"
+  ]
+}

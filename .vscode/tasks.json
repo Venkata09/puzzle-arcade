@@ -1,0 +1,41 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "test:go",
+      "type": "shell",
+      "command": "go test ./...",
+      "options": {
+        "cwd": "${workspaceFolder}/go"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "test:python",
+      "type": "shell",
+      "command": "pytest -q",
+      "options": {
+        "cwd": "${workspaceFolder}/python"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "test:java",
+      "type": "shell",
+      "command": "mvn -q test",
+      "options": {
+        "cwd": "${workspaceFolder}/java"
+      },
+      "problemMatcher": []
+    },
+    {
+      "label": "test:all",
+      "dependsOn": [
+        "test:go",
+        "test:python",
+        "test:java"
+      ],
+      "dependsOrder": "sequence"
+    }
+  ]
+}
